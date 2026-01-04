@@ -1,0 +1,63 @@
+{
+  "company_name": "TechCorp Inc",
+  "industry": "Enterprise SaaS",
+  "company_size": 500,
+  "funding_stage": "Series B",
+  "annual_revenue": 50000000,
+  "growth_signals": [
+    "Hiring rapidly",
+    "Expanding to enterprise",
+    "Recent funding"
+  ],
+  "budget": 500000,
+  "deal_size_expected": 300000,
+  "pricing_sensitivity": "low",
+  "tech_stack": [
+    "AWS",
+    "Kubernetes",
+    "Python",
+    "React"
+  ],
+  "integration_requirements": [
+    "Salesforce",
+    "Slack"
+  ],
+  "compliance_requirements": [
+    "SOC2",
+    "GDPR"
+  ],
+  "primary_contact": "Sarah Chen",
+  "decision_makers": [
+    {
+      "name": "Sarah Chen",
+      "role": "VP Engineering",
+      "influence_level": 9
+    },
+    {
+      "name": "David Park",
+      "role": "CTO",
+      "influence_level": 10
+    }
+  ],
+  "champions": [
+    {
+      "name": "Mike Torres",
+      "role": "Platform Engineering Director",
+      "influence_level": 8
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "GitHub"
+  ],
+  "risks": [
+    "Q4 budget review"
+  ],
+  "timeline": "Q2 2026",
+  "resource_needs": [
+    "Solutions Engineer for POC"
+  ],
+  "competitors": [
+    "CircleCI"
+  ]
+}

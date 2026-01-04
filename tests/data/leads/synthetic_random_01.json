@@ -1,0 +1,86 @@
+{
+  "company_name": "DigitalCorp",
+  "industry": "Telecommunications",
+  "company_size": 1196,
+  "funding_stage": "Public",
+  "annual_revenue": 118500612,
+  "growth_signals": [
+    "Revenue growth 150% YoY for past 3 years, on track for $100M ARR",
+    "Hiring 50+ engineers in next 6 months (15 open reqs currently)",
+    "Recent $50M Series B funding round led by top-tier VC"
+  ],
+  "budget": 992800,
+  "deal_size_expected": 482444,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "Prisma ORM",
+    "Red Hat OpenShift 4.14",
+    "Cloudflare Workers",
+    ".NET 8",
+    "Angular 17"
+  ],
+  "integration_requirements": [
+    "Microsoft Teams (E5 licenses)",
+    "Looker (Enterprise)"
+  ],
+  "compliance_requirements": [
+    "HITRUST CSF (healthcare security framework)"
+  ],
+  "primary_contact": "Maria Martinez",
+  "decision_makers": [
+    {
+      "name": "Maria Martinez",
+      "role": "Senior Engineer",
+      "influence_level": 9,
+      "notes": "Tenure: 6 years. Previously at Google/Amazon/Microsoft for 5 years. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Maria Lee",
+      "role": "Engineering Manager",
+      "influence_level": 6,
+      "notes": "Tenure: 8 years. Internal promotion after 8 years, deep company knowledge. Data-driven, requires extensive proof and case studies."
+    }
+  ],
+  "blockers": [
+    {
+      "name": "Kevin Davis",
+      "role": "CFO",
+      "influence_level": 8,
+      "notes": "Tenure: 8 years. External hire 6 months ago, bringing fresh perspective. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "Jennifer Brown",
+      "role": "CEO",
+      "influence_level": 9,
+      "notes": "Tenure: 8 years. Internal promotion after 8 years, deep company knowledge. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "Jennifer Chen",
+      "role": "CEO",
+      "influence_level": 8,
+      "notes": "Tenure: 7 years. Previously at Google/Amazon/Microsoft for 9 years. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "existing_vendor_relationships": [
+    "AWS",
+    "GitLab",
+    "Salesforce"
+  ],
+  "risks": [
+    "Previous vendor relationship ended poorly with litigation, creating trust issues",
+    "Recent failed migration project created organizational change fatigue",
+    "Budget freeze announced for Q4 2026 pending board review of all capital expenditures"
+  ],
+  "timeline": "Q1 2026",
+  "resource_needs": [
+    "Migration support"
+  ],
+  "competitors": [
+    "GitHub Actions (used by 30% of teams already, strong internal support)",
+    "TeamCity (JetBrains, used by Java teams, 50 build configurations)",
+    "Buildkite (preferred by platform team, hybrid architecture)",
+    "Jenkins (legacy system with 500+ pipelines, looking to replace)"
+  ]
+}

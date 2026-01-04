@@ -1,0 +1,65 @@
+{
+  "company_name": "QuantumSolutions",
+  "industry": "Financial Services",
+  "company_size": 48,
+  "funding_stage": "Series B",
+  "annual_revenue": 621094,
+  "growth_signals": [],
+  "budget": 4698,
+  "deal_size_expected": 14094,
+  "pricing_sensitivity": "high",
+  "tech_stack": [
+    "On-premise data centers (3 locations)",
+    "Auth0",
+    "Vercel",
+    "Supabase",
+    "Prisma ORM"
+  ],
+  "integration_requirements": [
+    "Tableau (Enterprise, 200+ users)",
+    "Workday HCM (Enterprise)",
+    "Oracle EBS (12.2)",
+    "GitHub Enterprise (500+ repos, SAML SSO)"
+  ],
+  "compliance_requirements": [
+    "PCI-DSS Level 1 (quarterly scans, annual audit)"
+  ],
+  "primary_contact": "David Miller",
+  "decision_makers": [
+    {
+      "name": "David Miller",
+      "role": "Senior Engineer",
+      "influence_level": 9,
+      "notes": "Tenure: 5 years. Former startup CTO with 2 successful exits, values innovation. Prefers in-person meetings, relationship-driven decision maker."
+    }
+  ],
+  "champions": [],
+  "blockers": [
+    {
+      "name": "Emily Moore",
+      "role": "Chief Architect",
+      "influence_level": 7,
+      "notes": "Tenure: 8 years. Business-focused MBA, prioritizes metrics and ROI over technology. Responds quickly to emails, prefers async communication."
+    }
+  ],
+  "existing_vendor_relationships": [
+    "GitHub",
+    "AWS",
+    "Google"
+  ],
+  "risks": [
+    "Failed previous implementation with competitor product 18 months ago, team skeptical",
+    "Security audit revealed compliance gaps requiring immediate remediation",
+    "Company-wide restructuring affecting 15% of workforce across all departments",
+    "Limited internal technical resources (only 2 DevOps engineers for 50-person team)",
+    "Competitive pressure from well-funded startup with similar solution at lower price"
+  ],
+  "timeline": "Q2 2026",
+  "resource_needs": [
+    "Standard implementation"
+  ],
+  "competitors": [
+    "CircleCI (currently evaluating, 30-day pilot in progress with platform team)",
+    "Drone CI (open source option under consideration, cost-sensitive)"
+  ]
+}

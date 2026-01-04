@@ -1,0 +1,69 @@
+{
+  "company_name": "GlobalGroup",
+  "industry": "Healthcare",
+  "company_size": 1093,
+  "funding_stage": "Seed",
+  "annual_revenue": 837098774,
+  "growth_signals": [
+    "Expanding into 3 new verticals (healthcare, finance, retail) with $50M investment",
+    "Hiring 50+ engineers in next 6 months (15 open reqs currently)"
+  ],
+  "budget": 728478,
+  "deal_size_expected": 481291,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "Red Hat OpenShift 4.14",
+    "Java 17 (Spring Boot 3.x)",
+    ".NET 8",
+    "ServiceNow"
+  ],
+  "integration_requirements": [
+    "Zendesk Support (Enterprise, 50 agents)",
+    "Datadog (Pro plan, 500+ hosts)",
+    "GitHub Enterprise (500+ repos, SAML SSO)",
+    "Looker (Enterprise)"
+  ],
+  "compliance_requirements": [
+    "FINRA (financial services regulations, audit trail requirements)",
+    "GLBA (Gramm-Leach-Bliley, financial privacy)",
+    "CCPA (California consumer data rights, opt-out procedures)"
+  ],
+  "primary_contact": "Lauren Johnson",
+  "decision_makers": [
+    {
+      "name": "Lauren Johnson",
+      "role": "Security Director",
+      "influence_level": 9,
+      "notes": "Tenure: 3 years. Former startup CTO with 2 successful exits, values innovation. Responds quickly to emails, prefers async communication."
+    }
+  ],
+  "champions": [],
+  "blockers": [
+    {
+      "name": "Jennifer Kim",
+      "role": "Senior Engineer",
+      "influence_level": 8,
+      "notes": "Tenure: 3 years. Traditional enterprise background, process-oriented, risk-averse. Data-driven, requires extensive proof and case studies."
+    },
+    {
+      "name": "Tom Smith",
+      "role": "Head of DevOps",
+      "influence_level": 6,
+      "notes": "Tenure: 4 years. Strong technical background, still writes code regularly. Trusts team recommendations, delegates technical decisions."
+    }
+  ],
+  "existing_vendor_relationships": [
+    "Atlassian"
+  ],
+  "risks": [
+    "Procurement process requires 6+ months with 5 approval layers and legal review",
+    "Limited internal technical resources (only 2 DevOps engineers for 50-person team)"
+  ],
+  "timeline": "Q1 2026",
+  "resource_needs": [
+    "Compliance audit"
+  ],
+  "competitors": [
+    "CircleCI (currently evaluating, 30-day pilot in progress with platform team)"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "company_name": "SmartSystems",
+  "industry": "Financial Services",
+  "company_size": 4059,
+  "funding_stage": "Private Equity",
+  "annual_revenue": 239041455,
+  "growth_signals": [
+    "Acquired 3 competitors in past 18 months, integrating technology stacks"
+  ],
+  "budget": 480565,
+  "deal_size_expected": 517418,
+  "pricing_sensitivity": "low",
+  "tech_stack": [
+    "C#",
+    "Firebase",
+    "Azure (AKS, Cosmos DB, Functions)",
+    "SQL Server 2022",
+    ".NET 8",
+    "Salesforce Enterprise"
+  ],
+  "integration_requirements": [
+    "Confluence (Enterprise, 1,000+ spaces)"
+  ],
+  "compliance_requirements": [
+    "CCPA (California consumer data rights, opt-out procedures)",
+    "PCI-DSS Level 1 (quarterly scans, annual audit)",
+    "FedRAMP Moderate (government cloud authorization)"
+  ],
+  "primary_contact": "Jennifer Patel",
+  "decision_makers": [
+    {
+      "name": "Jennifer Patel",
+      "role": "Tech Lead",
+      "influence_level": 7,
+      "notes": "Tenure: 5 years. Traditional enterprise background, process-oriented, risk-averse. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "James Chen",
+      "role": "CEO",
+      "influence_level": 7,
+      "notes": "Tenure: 8 years. External hire 6 months ago, bringing fresh perspective. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Kevin Johnson",
+      "role": "Platform Engineering Director",
+      "influence_level": 9,
+      "notes": "Tenure: 7 years. Traditional enterprise background, process-oriented, risk-averse. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Lisa Brown",
+      "role": "VP Engineering",
+      "influence_level": 7,
+      "notes": "Tenure: 6 years. Internal promotion after 6 years, deep company knowledge. Hands-on evaluator, wants to test product personally."
+    },
+    {
+      "name": "Maria Martinez",
+      "role": "VP Engineering",
+      "influence_level": 8,
+      "notes": "Tenure: 8 years. External hire 6 months ago, bringing fresh perspective. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "Google",
+    "Microsoft",
+    "GitHub"
+  ],
+  "risks": [
+    "CEO announced departure effective Q2, replacement search underway with board",
+    "Company-wide restructuring affecting 15% of workforce across all departments",
+    "Competitive pressure from well-funded startup with similar solution at lower price",
+    "Recent failed migration project created organizational change fatigue",
+    "Existing 3-year contract with incumbent vendor expires in 8 months, renewal under discussion"
+  ],
+  "timeline": "Q1 2026",
+  "resource_needs": [
+    "Security review",
+    "Solutions Engineer for POC"
+  ],
+  "competitors": [
+    "Buildkite (preferred by platform team, hybrid architecture)",
+    "Drone CI (open source option under consideration, cost-sensitive)",
+    "Azure DevOps (preferred by IT due to Microsoft partnership, EA discount)",
+    "GitHub Actions (used by 30% of teams already, strong internal support)"
+  ]
+}

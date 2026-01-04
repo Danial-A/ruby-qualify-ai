@@ -1,0 +1,15 @@
+autogen-core==0.7.5
+autogen-ext==0.7.5
+openai==2.14.0
+pydantic==2.12.5
+python-dotenv==1.0.1
+pytest==8.3.4
+pytest-asyncio==0.24.0
+azure-identity==1.19.0
+
+# Development tools (optional)
+black==24.10.0
+pylint==3.3.2
+
+# Configuration
+tomli==2.0.1;

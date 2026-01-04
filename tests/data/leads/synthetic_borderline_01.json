@@ -1,0 +1,64 @@
+{
+  "company_name": "ApexLabs",
+  "industry": "Technology",
+  "company_size": 296,
+  "funding_stage": "Seed",
+  "annual_revenue": 20758925,
+  "growth_signals": [
+    "Acquired 3 competitors in past 18 months, integrating technology stacks"
+  ],
+  "budget": 175580,
+  "deal_size_expected": 129352,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "Datadog",
+    "PostgreSQL 15",
+    "AWS (EC2, S3, Lambda, RDS, EKS)",
+    "Salesforce Enterprise"
+  ],
+  "integration_requirements": [
+    "Office 365 (E5, 2,000+ licenses)"
+  ],
+  "compliance_requirements": [
+    "SOX (Sarbanes-Oxley, financial controls)",
+    "FedRAMP Moderate (government cloud authorization)"
+  ],
+  "primary_contact": "Emily Garcia",
+  "decision_makers": [
+    {
+      "name": "Emily Garcia",
+      "role": "VP Product",
+      "influence_level": 10,
+      "notes": "Tenure: 2 years. Traditional enterprise background, process-oriented, risk-averse. Responds quickly to emails, prefers async communication."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Jessica Lee",
+      "role": "Chief Architect",
+      "influence_level": 8,
+      "notes": "Tenure: 3 years. Internal promotion after 3 years, deep company knowledge. Trusts team recommendations, delegates technical decisions."
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "AWS",
+    "GitHub"
+  ],
+  "risks": [
+    "Company-wide restructuring affecting 15% of workforce across all departments",
+    "Previous vendor relationship ended poorly with litigation, creating trust issues"
+  ],
+  "timeline": "Q2 2026",
+  "resource_needs": [
+    "Security review",
+    "Custom integrations",
+    "Solutions Engineer for POC"
+  ],
+  "competitors": [
+    "CircleCI (currently evaluating, 30-day pilot in progress with platform team)",
+    "GitLab CI/CD (strong advocate in VP Engineering, integrated with GitLab SCM)",
+    "Travis CI (existing contract expires Q3 2026, up for renewal)",
+    "Azure DevOps (preferred by IT due to Microsoft partnership, EA discount)"
+  ]
+}

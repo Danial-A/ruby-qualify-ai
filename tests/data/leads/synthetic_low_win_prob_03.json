@@ -1,0 +1,68 @@
+{
+  "company_name": "TechInc",
+  "industry": "AI/ML",
+  "company_size": 1949,
+  "funding_stage": "Bootstrapped",
+  "annual_revenue": 100294292,
+  "growth_signals": [
+    "Won 'Best Enterprise Software' award at major industry conference"
+  ],
+  "budget": 1389895,
+  "deal_size_expected": 1026587,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "SAP HANA",
+    "Perl 5",
+    "C#"
+  ],
+  "integration_requirements": [
+    "Segment (Business Tier)",
+    "PagerDuty (Business plan, 50+ users)",
+    "Intercom (Advanced plan)",
+    "GitLab Ultimate (self-hosted, 200+ projects)",
+    "Salesforce CRM (Enterprise Edition, 500+ users)"
+  ],
+  "compliance_requirements": [
+    "SOC 2 Type II (annual audit, last completed Q4 2025)",
+    "NIST 800-53 (security controls framework)"
+  ],
+  "primary_contact": "James Wilson",
+  "decision_makers": [
+    {
+      "name": "James Wilson",
+      "role": "CEO",
+      "influence_level": 8,
+      "notes": "Tenure: 6 years. Internal promotion after 6 years, deep company knowledge. Prefers in-person meetings, relationship-driven decision maker."
+    }
+  ],
+  "champions": [],
+  "blockers": [
+    {
+      "name": "David Kim",
+      "role": "VP Engineering",
+      "influence_level": 9,
+      "notes": "Tenure: 1 years. Strong technical background, still writes code regularly. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "William Lee",
+      "role": "VP Product",
+      "influence_level": 9,
+      "notes": "Tenure: 2 years. Former startup CTO with 2 successful exits, values innovation. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "existing_vendor_relationships": [],
+  "risks": [
+    "CFO pushing for 20% cost reduction initiatives across all departments",
+    "Recent data breach affecting 10,000 customers, regulatory investigation ongoing",
+    "Previous vendor relationship ended poorly with litigation, creating trust issues"
+  ],
+  "timeline": "12-18 months",
+  "resource_needs": [
+    "Standard implementation",
+    "24/7 support"
+  ],
+  "competitors": [
+    "CircleCI (currently evaluating, 30-day pilot in progress with platform team)",
+    "Azure DevOps (preferred by IT due to Microsoft partnership, EA discount)"
+  ]
+}

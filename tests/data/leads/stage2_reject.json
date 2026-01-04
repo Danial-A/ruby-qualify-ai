@@ -1,0 +1,74 @@
+{
+  "company_name": "Enterprise Corp",
+  "industry": "Financial Services",
+  "company_size": 2000,
+  "funding_stage": "Public",
+  "annual_revenue": 500000000,
+  "growth_signals": [
+    "Market leader",
+    "Stable growth"
+  ],
+  "budget": 1000000,
+  "deal_size_expected": 800000,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "Legacy mainframe",
+    "COBOL",
+    "On-premise only"
+  ],
+  "integration_requirements": [
+    "SAP",
+    "Oracle",
+    "Custom legacy systems",
+    "Mainframe",
+    "Multiple databases"
+  ],
+  "compliance_requirements": [
+    "SOC2",
+    "PCI-DSS",
+    "FINRA"
+  ],
+  "primary_contact": "Unknown",
+  "decision_makers": [
+    {
+      "name": "Tom Richards",
+      "role": "VP Finance",
+      "influence_level": 9
+    }
+  ],
+  "champions": [],
+  "blockers": [
+    {
+      "name": "Jennifer Liu",
+      "role": "Security Director",
+      "influence_level": 8
+    },
+    {
+      "name": "Tom Richards",
+      "role": "VP Finance",
+      "influence_level": 9
+    }
+  ],
+  "existing_vendor_relationships": [
+    "Salesforce",
+    "Oracle",
+    "SAP",
+    "Microsoft"
+  ],
+  "risks": [
+    "Existing vendor lock-in",
+    "Complex procurement"
+  ],
+  "timeline": "12-18 months",
+  "resource_needs": [
+    "Extensive custom development",
+    "Dedicated team"
+  ],
+  "competitors": [
+    "Salesforce",
+    "Oracle",
+    "SAP",
+    "Microsoft",
+    "IBM"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "company_name": "ApexSystems",
+  "industry": "Media",
+  "company_size": 1523,
+  "funding_stage": "Bootstrapped",
+  "annual_revenue": 56929820,
+  "growth_signals": [
+    "Strategic partnership announced with Microsoft/AWS/Google Cloud",
+    "Acquired 3 competitors in past 18 months, integrating technology stacks",
+    "Won 'Best Enterprise Software' award at major industry conference",
+    "Customer base grew from 500 to 5,000 enterprise customers in 12 months",
+    "Recent $50M Series B funding round led by top-tier VC"
+  ],
+  "budget": 767724,
+  "deal_size_expected": 435119,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "TypeScript 5.0",
+    "Docker",
+    "Kubernetes 1.28",
+    "Go 1.21",
+    "Node.js 20 (Express, NestJS)",
+    "Terraform",
+    "GitHub Actions",
+    "PostgreSQL 15",
+    "AWS (EC2, S3, Lambda, RDS, EKS)",
+    "Datadog"
+  ],
+  "integration_requirements": [
+    "Google Workspace (Enterprise, 1,000+ users)",
+    "Jira Software (Premium, 300+ projects)",
+    "Segment (Business Tier)",
+    "Confluence (Enterprise, 1,000+ spaces)",
+    "Oracle EBS (12.2)"
+  ],
+  "compliance_requirements": [
+    "FedRAMP Moderate (government cloud authorization)"
+  ],
+  "primary_contact": "Emily Lee",
+  "decision_makers": [
+    {
+      "name": "Emily Lee",
+      "role": "VP Engineering",
+      "influence_level": 8,
+      "notes": "Tenure: 3 years. Traditional enterprise background, process-oriented, risk-averse. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "Kevin Park",
+      "role": "Head of DevOps",
+      "influence_level": 10,
+      "notes": "Tenure: 8 years. Internal promotion after 8 years, deep company knowledge. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Rachel Liu",
+      "role": "VP Engineering",
+      "influence_level": 9,
+      "notes": "Tenure: 3 years. Previously at Google/Amazon/Microsoft for 6 years. Prefers in-person meetings, relationship-driven decision maker."
+    },
+    {
+      "name": "Robert Johnson",
+      "role": "Engineering Manager",
+      "influence_level": 10,
+      "notes": "Tenure: 5 years. Former startup CTO with 2 successful exits, values innovation. Prefers in-person meetings, relationship-driven decision maker."
+    }
+  ],
+  "champions": [
+    {
+      "name": "David Smith",
+      "role": "CEO",
+      "influence_level": 7,
+      "notes": "Tenure: 6 years. Business-focused MBA, prioritizes metrics and ROI over technology. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "Jessica Moore",
+      "role": "CEO",
+      "influence_level": 6,
+      "notes": "Tenure: 3 years. Previously at Google/Amazon/Microsoft for 6 years. Prefers in-person meetings, relationship-driven decision maker."
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "GitLab",
+    "Microsoft",
+    "Google"
+  ],
+  "risks": [
+    "Budget freeze announced for Q4 2026 pending board review of all capital expenditures",
+    "Regulatory changes (GDPR, CCPA) requiring $2M compliance investment",
+    "Competitive pressure from well-funded startup with similar solution at lower price"
+  ],
+  "timeline": "Q1 2026",
+  "resource_needs": [
+    "Custom integrations"
+  ],
+  "competitors": [
+    "Travis CI (existing contract expires Q3 2026, up for renewal)"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "company_name": "GrowthCo",
+  "industry": "Technology",
+  "company_size": 800,
+  "funding_stage": "Series C",
+  "annual_revenue": 80000000,
+  "growth_signals": [
+    "Rapid expansion",
+    "New markets"
+  ],
+  "budget": 600000,
+  "deal_size_expected": 400000,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "AWS",
+    "Kubernetes",
+    "Node.js"
+  ],
+  "integration_requirements": [
+    "Salesforce",
+    "Zendesk"
+  ],
+  "compliance_requirements": [
+    "SOC2"
+  ],
+  "primary_contact": "Alex Johnson",
+  "decision_makers": [
+    {
+      "name": "Alex Johnson",
+      "role": "VP Operations",
+      "influence_level": 8
+    }
+  ],
+  "champions": [
+    {
+      "name": "Maria Garcia",
+      "role": "Engineering Manager",
+      "influence_level": 7
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "Atlassian"
+  ],
+  "risks": [
+    "Budget freeze in Q4",
+    "Pending merger with competitor",
+    "Executive turnover - CEO leaving",
+    "Restructuring underway",
+    "Layoffs announced"
+  ],
+  "timeline": "Immediate",
+  "resource_needs": [
+    "24/7 support",
+    "Dedicated account team",
+    "Custom integrations"
+  ],
+  "competitors": [
+    "GitHub Actions",
+    "Jenkins"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "company_name": "Insurance Systems",
+  "industry": "Insurance",
+  "company_size": 896,
+  "funding_stage": "Public",
+  "annual_revenue": 128209227,
+  "growth_signals": [
+    "Hiring 50+ engineers in next 6 months (15 open reqs currently)",
+    "Acquired 3 competitors in past 18 months, integrating technology stacks",
+    "Customer base grew from 500 to 5,000 enterprise customers in 12 months",
+    "IPO preparation underway, targeting Q4 2026 listing on NASDAQ",
+    "Recent $50M Series B funding round led by top-tier VC",
+    "Strategic partnership announced with Microsoft/AWS/Google Cloud"
+  ],
+  "budget": 734510,
+  "deal_size_expected": 495722,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "Elasticsearch 8",
+    "GitHub Actions",
+    "PostgreSQL 15",
+    "Azure (AKS, Cosmos DB, Functions)",
+    "Redis 7",
+    "GraphQL",
+    "AWS (EC2, S3, Lambda, RDS, EKS)",
+    "Go 1.21",
+    "Kubernetes 1.28",
+    "Docker"
+  ],
+  "integration_requirements": [
+    "Workday HCM (Enterprise)",
+    "Slack (Enterprise Grid, 2,000+ users)"
+  ],
+  "compliance_requirements": [
+    "NIST 800-53 (security controls framework)",
+    "FISMA (federal information security requirements)"
+  ],
+  "primary_contact": "Maria Moore",
+  "decision_makers": [
+    {
+      "name": "Maria Moore",
+      "role": "CFO",
+      "influence_level": 10,
+      "notes": "Tenure: 1 years. Previously at Google/Amazon/Microsoft for 7 years. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "William Kim",
+      "role": "CTO",
+      "influence_level": 10,
+      "notes": "Tenure: 6 years. Business-focused MBA, prioritizes metrics and ROI over technology. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "Jennifer Kim",
+      "role": "Chief Architect",
+      "influence_level": 7,
+      "notes": "Tenure: 7 years. Internal promotion after 7 years, deep company knowledge. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "James Taylor",
+      "role": "Security Director",
+      "influence_level": 9,
+      "notes": "Tenure: 6 years. Previously at Google/Amazon/Microsoft for 10 years. Prefers in-person meetings, relationship-driven decision maker."
+    },
+    {
+      "name": "Michael Williams",
+      "role": "CEO",
+      "influence_level": 8,
+      "notes": "Tenure: 6 years. Previously at Google/Amazon/Microsoft for 4 years. Trusts team recommendations, delegates technical decisions."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Lisa Martinez",
+      "role": "Head of DevOps",
+      "influence_level": 9,
+      "notes": "Tenure: 8 years. Business-focused MBA, prioritizes metrics and ROI over technology. Hands-on evaluator, wants to test product personally."
+    },
+    {
+      "name": "Sarah Patel",
+      "role": "VP IT",
+      "influence_level": 7,
+      "notes": "Tenure: 5 years. Internal promotion after 5 years, deep company knowledge. Trusts team recommendations, delegates technical decisions."
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "Atlassian",
+    "AWS",
+    "Salesforce"
+  ],
+  "risks": [
+    "CEO announced departure effective Q2, replacement search underway with board",
+    "Competitive pressure from well-funded startup with similar solution at lower price",
+    "Security audit revealed compliance gaps requiring immediate remediation"
+  ],
+  "timeline": "Q3 2026",
+  "resource_needs": [
+    "Compliance audit",
+    "Dedicated account team"
+  ],
+  "competitors": []
+}

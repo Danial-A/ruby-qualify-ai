@@ -1,0 +1,92 @@
+{
+  "company_name": "E-commerce Technologies",
+  "industry": "E-commerce",
+  "company_size": 1206,
+  "funding_stage": "Public",
+  "annual_revenue": 177264637,
+  "growth_signals": [
+    "Opened new offices in London, Singapore, Sydney with 200+ employees",
+    "Migrating entire infrastructure to cloud (AWS/Azure) - $10M investment",
+    "New product line launching Q2 2026 targeting Fortune 500 customers",
+    "Hiring 50+ engineers in next 6 months (15 open reqs currently)",
+    "Expanding into 3 new verticals (healthcare, finance, retail) with $50M investment",
+    "Recent $50M Series B funding round led by top-tier VC",
+    "Building out new data science and ML team (20 PhD-level hires)",
+    "Won 'Best Enterprise Software' award at major industry conference",
+    "Strategic partnership announced with Microsoft/AWS/Google Cloud",
+    "Revenue growth 150% YoY for past 3 years, on track for $100M ARR"
+  ],
+  "budget": 312440,
+  "deal_size_expected": 229667,
+  "pricing_sensitivity": "low",
+  "tech_stack": [
+    "AWS (EC2, S3, Lambda, RDS, EKS)",
+    "Kubernetes 1.28",
+    "Docker",
+    "Datadog",
+    "Azure (AKS, Cosmos DB, Functions)",
+    "React 18",
+    "Terraform",
+    "Node.js 20 (Express, NestJS)"
+  ],
+  "integration_requirements": [],
+  "compliance_requirements": [],
+  "primary_contact": "Emily Williams",
+  "decision_makers": [
+    {
+      "name": "Emily Williams",
+      "role": "Platform Engineering Director",
+      "influence_level": 10,
+      "notes": "Tenure: 2 years. Former startup CTO with 2 successful exits, values innovation. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Michelle Davis",
+      "role": "Senior Engineer",
+      "influence_level": 9,
+      "notes": "Tenure: 6 years. Traditional enterprise background, process-oriented, risk-averse. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "Alex Park",
+      "role": "Chief Architect",
+      "influence_level": 8,
+      "notes": "Tenure: 6 years. Business-focused MBA, prioritizes metrics and ROI over technology. Prefers in-person meetings, relationship-driven decision maker."
+    },
+    {
+      "name": "Lauren Martinez",
+      "role": "CEO",
+      "influence_level": 8,
+      "notes": "Tenure: 2 years. External hire 6 months ago, bringing fresh perspective. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Amanda Wang",
+      "role": "VP Engineering",
+      "influence_level": 9,
+      "notes": "Tenure: 3 years. Business-focused MBA, prioritizes metrics and ROI over technology. Prefers in-person meetings, relationship-driven decision maker."
+    },
+    {
+      "name": "Emily Miller",
+      "role": "Security Director",
+      "influence_level": 7,
+      "notes": "Tenure: 2 years. Business-focused MBA, prioritizes metrics and ROI over technology. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "Microsoft",
+    "AWS"
+  ],
+  "risks": [
+    "Security audit revealed compliance gaps requiring immediate remediation",
+    "Regulatory changes (GDPR, CCPA) requiring $2M compliance investment",
+    "Failed previous implementation with competitor product 18 months ago, team skeptical"
+  ],
+  "timeline": "Q3 2026",
+  "resource_needs": [
+    "24/7 support"
+  ],
+  "competitors": [
+    "Drone CI (open source option under consideration, cost-sensitive)"
+  ]
+}

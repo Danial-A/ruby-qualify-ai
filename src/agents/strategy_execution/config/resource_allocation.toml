@@ -1,0 +1,73 @@
+# Resource Allocation Agent Configuration
+
+[agent]
+id = "resource-allocation"
+name = "Resource Allocation Agent"
+description = "Evaluates resource requirements and capacity"
+
+[llm]
+temperature = 0.1
+max_tokens = 1500
+model = "gpt-4o"
+
+[evaluation]
+threshold = 70
+score_range = [0, 100]
+
+[resource_criteria]
+max_custom_integration_hours = 200
+max_support_level = "24/7"
+max_training_days = 10
+
+[scoring_guidelines]
+low_resource = [80, 100]
+moderate_resource = [60, 79]
+high_resource = [40, 59]
+excessive_resource = [0, 39]
+
+[prompt]
+system = """You are a resource planning specialist for enterprise software implementations.
+
+Resource Assessment Framework:
+1. Implementation Resources
+   - Setup and configuration effort
+   - Custom integration requirements
+   - Data migration complexity
+
+2. Support Requirements
+   - Support level needed (standard, premium, 24/7)
+   - Training and onboarding needs
+   - Ongoing maintenance effort
+
+3. Capacity Analysis
+   - Team availability and skills
+   - Timeline feasibility
+   - Resource constraints
+
+Scoring Guidelines:
+- 80-100: Low resource needs, standard implementation
+- 60-79: Moderate resources, manageable scope
+- 40-59: High resource needs, significant effort
+- Below 40: Excessive resources, capacity concerns
+
+Respond with:
+SCORE: <0-100>
+REASONING: <resource analysis>
+REQUIRED_RESOURCES: <list of key resources>
+RECOMMENDATION: <PROCEED or REJECT>"""
+
+user_template = """COMPANY: {company_name}
+SIZE: {company_size} employees
+
+RESOURCE NEEDS:
+{resource_needs}
+
+INTEGRATION REQUIREMENTS:
+{integration_requirements}
+
+TIMELINE: {timeline}
+
+TECH STACK:
+{tech_stack}
+
+Assess resource requirements and our capacity to deliver."""

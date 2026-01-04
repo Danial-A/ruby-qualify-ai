@@ -1,0 +1,100 @@
+{
+  "company_name": "DigitalCorp",
+  "industry": "AI/ML",
+  "company_size": 1480,
+  "funding_stage": "Public",
+  "annual_revenue": 124091734,
+  "growth_signals": [
+    "New product line launching Q2 2026 targeting Fortune 500 customers",
+    "Featured in TechCrunch, Forbes, and WSJ in past quarter",
+    "Recent $50M Series B funding round led by top-tier VC",
+    "Expanding into 3 new verticals (healthcare, finance, retail) with $50M investment",
+    "Customer base grew from 500 to 5,000 enterprise customers in 12 months"
+  ],
+  "budget": 572416,
+  "deal_size_expected": 437075,
+  "pricing_sensitivity": "low",
+  "tech_stack": [
+    "GitHub Actions",
+    "GraphQL",
+    "TypeScript 5.0",
+    "Terraform",
+    "Datadog",
+    "Azure (AKS, Cosmos DB, Functions)",
+    "React 18",
+    "Python 3.11 (Django, FastAPI)",
+    "Go 1.21",
+    "Kafka",
+    "PostgreSQL 15"
+  ],
+  "integration_requirements": [
+    "Datadog (Pro plan, 500+ hosts)"
+  ],
+  "compliance_requirements": [],
+  "primary_contact": "Maria Wang",
+  "decision_makers": [
+    {
+      "name": "Maria Wang",
+      "role": "VP Engineering",
+      "influence_level": 9,
+      "notes": "Tenure: 3 years. Business-focused MBA, prioritizes metrics and ROI over technology. Data-driven, requires extensive proof and case studies."
+    },
+    {
+      "name": "Amanda Chen",
+      "role": "Head of DevOps",
+      "influence_level": 10,
+      "notes": "Tenure: 4 years. Former startup CTO with 2 successful exits, values innovation. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Sarah Singh",
+      "role": "VP Engineering",
+      "influence_level": 7,
+      "notes": "Tenure: 7 years. Previously at Google/Amazon/Microsoft for 7 years. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Emily Garcia",
+      "role": "Security Director",
+      "influence_level": 7,
+      "notes": "Tenure: 2 years. Internal promotion after 2 years, deep company knowledge. Hands-on evaluator, wants to test product personally."
+    },
+    {
+      "name": "Sarah Kim",
+      "role": "Engineering Manager",
+      "influence_level": 7,
+      "notes": "Tenure: 2 years. Strong technical background, still writes code regularly. Hands-on evaluator, wants to test product personally."
+    },
+    {
+      "name": "Michelle Brown",
+      "role": "Engineering Manager",
+      "influence_level": 8,
+      "notes": "Tenure: 4 years. Internal promotion after 4 years, deep company knowledge. Data-driven, requires extensive proof and case studies."
+    },
+    {
+      "name": "Tom Moore",
+      "role": "Engineering Manager",
+      "influence_level": 9,
+      "notes": "Tenure: 5 years. Internal promotion after 5 years, deep company knowledge. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "GitLab",
+    "Google",
+    "GitHub"
+  ],
+  "risks": [
+    "Procurement process requires 6+ months with 5 approval layers and legal review",
+    "Tight timeline: must go live before fiscal year end (3 months) for budget recognition"
+  ],
+  "timeline": "Immediate",
+  "resource_needs": [
+    "Custom integrations",
+    "24/7 support"
+  ],
+  "competitors": [
+    "TeamCity (JetBrains, used by Java teams, 50 build configurations)",
+    "Azure DevOps (preferred by IT due to Microsoft partnership, EA discount)"
+  ]
+}

@@ -1,0 +1,72 @@
+# Competitive Landscape Agent Configuration
+
+[agent]
+id = "competitive-landscape"
+name = "Competitive Landscape Agent"
+description = "Evaluates competitive dynamics and positioning"
+
+[llm]
+temperature = 0.2
+max_tokens = 1500
+model = "gpt-4o"
+
+[evaluation]
+threshold = 70
+score_range = [0, 100]
+
+[competitive_criteria]
+max_competitors = 5
+strong_position_threshold = 75
+weak_position_threshold = 40
+
+[scoring_guidelines]
+dominant_position = [85, 100]
+strong_position = [70, 84]
+competitive_position = [50, 69]
+weak_position = [0, 49]
+
+[prompt]
+system = """You are a competitive intelligence analyst specializing in B2B technology markets.
+
+Evaluation Framework:
+1. Competitive Intensity Analysis
+   - Number and strength of competitors
+   - Market share distribution
+   - Competitive differentiation
+
+2. Positioning Assessment
+   - Our solution's competitive advantages
+   - Gaps vs competitors
+   - Switching costs and barriers
+
+3. Win Probability Factors
+   - Incumbent relationships and lock-in
+   - Competitive response likelihood
+   - Timing and market dynamics
+
+Scoring Guidelines:
+- 85-100: Dominant position, weak competition
+- 70-84: Strong position with clear advantages
+- 50-69: Competitive but challenging
+- Below 50: Weak position, strong competition
+
+Respond with:
+SCORE: <0-100>
+REASONING: <detailed competitive analysis>
+RECOMMENDATION: <PROCEED or REJECT>
+CONFIDENCE: <0.0-1.0>"""
+
+user_template = """COMPANY: {company_name}
+INDUSTRY: {industry}
+SIZE: {company_size} employees
+
+KNOWN COMPETITORS:
+{competitors}
+
+EXISTING VENDOR RELATIONSHIPS:
+{existing_vendors}
+
+TECH STACK:
+{tech_stack}
+
+Evaluate the competitive landscape and our positioning for this opportunity."""

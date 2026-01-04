@@ -1,0 +1,66 @@
+{
+  "company_name": "SmartLabs",
+  "industry": "Manufacturing",
+  "company_size": 1746,
+  "funding_stage": "Private Equity",
+  "annual_revenue": 403584078,
+  "growth_signals": [
+    "Acquired 3 competitors in past 18 months, integrating technology stacks",
+    "Featured in TechCrunch, Forbes, and WSJ in past quarter",
+    "Won 'Best Enterprise Software' award at major industry conference"
+  ],
+  "budget": 647167,
+  "deal_size_expected": 339125,
+  "pricing_sensitivity": "high",
+  "tech_stack": [
+    "Prisma ORM",
+    "Vercel",
+    "Terraform"
+  ],
+  "integration_requirements": [],
+  "compliance_requirements": [
+    "SOX (Sarbanes-Oxley, financial controls)"
+  ],
+  "primary_contact": "Alex Wilson",
+  "decision_makers": [
+    {
+      "name": "Alex Wilson",
+      "role": "Senior Engineer",
+      "influence_level": 9,
+      "notes": "Tenure: 1 years. Traditional enterprise background, process-oriented, risk-averse. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Tom Wilson",
+      "role": "CFO",
+      "influence_level": 9,
+      "notes": "Tenure: 1 years. Previously at Google/Amazon/Microsoft for 10 years. Hands-on evaluator, wants to test product personally."
+    },
+    {
+      "name": "James Rodriguez",
+      "role": "Chief Architect",
+      "influence_level": 9,
+      "notes": "Tenure: 4 years. External hire 6 months ago, bringing fresh perspective. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "GitLab",
+    "Atlassian"
+  ],
+  "risks": [
+    "Budget freeze announced for Q4 2026 pending board review of all capital expenditures",
+    "Limited internal technical resources (only 2 DevOps engineers for 50-person team)"
+  ],
+  "timeline": "Q2 2026",
+  "resource_needs": [
+    "Standard implementation"
+  ],
+  "competitors": [
+    "Drone CI (open source option under consideration, cost-sensitive)",
+    "GitLab CI/CD (strong advocate in VP Engineering, integrated with GitLab SCM)",
+    "Azure DevOps (preferred by IT due to Microsoft partnership, EA discount)",
+    "Buildkite (preferred by platform team, hybrid architecture)"
+  ]
+}

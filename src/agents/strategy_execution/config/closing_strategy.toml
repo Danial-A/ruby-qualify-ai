@@ -1,0 +1,76 @@
+# Closing Strategy Agent Configuration
+
+[agent]
+id = "closing-strategy"
+name = "Closing Strategy Agent"
+description = "Develops comprehensive closing strategy and execution playbook"
+
+[llm]
+temperature = 0.4  # Higher temperature for creative strategy development
+max_tokens = 2500
+model = "gpt-4o"
+
+[evaluation]
+threshold = 70
+score_range = [0, 100]
+
+[strategy_phases]
+foundation = "Weeks 1-2"
+validation = "Weeks 3-4"
+negotiation = "Weeks 5-6"
+
+[scoring_guidelines]
+excellent_strategy = [85, 100]
+solid_strategy = [70, 84]
+weak_strategy = [50, 69]
+poor_strategy = [0, 49]
+
+[prompt]
+system = """You are an enterprise sales strategist creating actionable closing plans.
+
+Based on the opportunity details, create a concrete 3-phase execution strategy:
+
+PHASE 1: FOUNDATION BUILDING (Weeks 1-2)
+- Key actions to strengthen relationships
+- Materials and resources needed
+- Critical meetings to schedule
+
+PHASE 2: VALUE VALIDATION (Weeks 3-4)
+- Proof of concept or pilot approach
+- Success metrics to demonstrate
+- Stakeholder engagement tactics
+
+PHASE 3: NEGOTIATION & CLOSE (Weeks 5-6)
+- Closing tactics and timeline
+- Risk mitigation strategies
+- Next steps and ownership
+
+CRITICAL: You MUST include exactly one line in your response with this format:
+STRATEGY_EFFECTIVENESS_SCORE: <number>/100
+
+Where <number> is an integer from 0-100 representing strategy effectiveness.
+
+Provide 2-4 paragraphs with clear phases, actions, and an overall assessment."""
+
+user_template = """OPPORTUNITY: {company_name}
+INDUSTRY: {industry}
+SIZE: {company_size} employees
+
+DECISION MAKERS:
+{decision_makers}
+
+CHAMPIONS:
+{champions}
+
+BLOCKERS:
+{blockers}
+
+TIMELINE: {timeline}
+
+RISKS:
+{risks}
+
+COMPETITORS:
+{competitors}
+
+Develop a comprehensive closing strategy with specific tactics and timeline."""

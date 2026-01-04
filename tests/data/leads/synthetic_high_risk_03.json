@@ -1,0 +1,69 @@
+{
+  "company_name": "CloudSolutions",
+  "industry": "Media",
+  "company_size": 1069,
+  "funding_stage": "Seed",
+  "annual_revenue": 80541943,
+  "growth_signals": [
+    "Opened new offices in London, Singapore, Sydney with 200+ employees",
+    "Recent $50M Series B funding round led by top-tier VC",
+    "Acquired 3 competitors in past 18 months, integrating technology stacks",
+    "Won 'Best Enterprise Software' award at major industry conference"
+  ],
+  "budget": 657981,
+  "deal_size_expected": 447273,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "GitHub Actions",
+    "AWS (EC2, S3, Lambda, RDS, EKS)",
+    "Docker"
+  ],
+  "integration_requirements": [
+    "Intercom (Advanced plan)",
+    "Datadog (Pro plan, 500+ hosts)",
+    "Workday HCM (Enterprise)",
+    "ServiceNow ITSM (Enterprise)"
+  ],
+  "compliance_requirements": [
+    "GLBA (Gramm-Leach-Bliley, financial privacy)",
+    "FISMA (federal information security requirements)"
+  ],
+  "primary_contact": "Kevin Singh",
+  "decision_makers": [
+    {
+      "name": "Kevin Singh",
+      "role": "VP Product",
+      "influence_level": 7,
+      "notes": "Tenure: 3 years. Previously at Google/Amazon/Microsoft for 10 years. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Jennifer Johnson",
+      "role": "Platform Engineering Director",
+      "influence_level": 7,
+      "notes": "Tenure: 1 years. External hire 6 months ago, bringing fresh perspective. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "Lauren Kim",
+      "role": "VP Product",
+      "influence_level": 8,
+      "notes": "Tenure: 6 years. Former startup CTO with 2 successful exits, values innovation. Responds quickly to emails, prefers async communication."
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [],
+  "risks": [
+    "Pending merger with competitor expected to close in 6 months, integration uncertainty",
+    "Tight timeline: must go live before fiscal year end (3 months) for budget recognition",
+    "Key champion (VP Engineering) may leave for competitor, succession planning unclear",
+    "Layoffs announced: 200 employees across engineering and sales organizations",
+    "Budget freeze announced for Q4 2026 pending board review of all capital expenditures"
+  ],
+  "timeline": "6-12 months",
+  "resource_needs": [
+    "Solutions Engineer for POC",
+    "Migration support"
+  ],
+  "competitors": []
+}

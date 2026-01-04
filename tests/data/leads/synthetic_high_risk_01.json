@@ -1,0 +1,80 @@
+{
+  "company_name": "Retail Enterprises",
+  "industry": "Retail",
+  "company_size": 418,
+  "funding_stage": "Series B",
+  "annual_revenue": 108105766,
+  "growth_signals": [
+    "Won 'Best Enterprise Software' award at major industry conference",
+    "IPO preparation underway, targeting Q4 2026 listing on NASDAQ",
+    "Expanding from SMB to enterprise market segment with dedicated team",
+    "Building out new data science and ML team (20 PhD-level hires)"
+  ],
+  "budget": 401973,
+  "deal_size_expected": 248353,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "Node.js 20 (Express, NestJS)",
+    "Go 1.21",
+    "GraphQL",
+    "AWS (EC2, S3, Lambda, RDS, EKS)",
+    "React 18"
+  ],
+  "integration_requirements": [
+    "Zendesk Support (Enterprise, 50 agents)",
+    "Confluence (Enterprise, 1,000+ spaces)",
+    "Salesforce CRM (Enterprise Edition, 500+ users)"
+  ],
+  "compliance_requirements": [],
+  "primary_contact": "Brian Taylor",
+  "decision_makers": [
+    {
+      "name": "Brian Taylor",
+      "role": "VP Operations",
+      "influence_level": 9,
+      "notes": "Tenure: 3 years. External hire 6 months ago, bringing fresh perspective. Prefers in-person meetings, relationship-driven decision maker."
+    },
+    {
+      "name": "Lisa Brown",
+      "role": "Director of Engineering",
+      "influence_level": 9,
+      "notes": "Tenure: 2 years. Business-focused MBA, prioritizes metrics and ROI over technology. Responds quickly to emails, prefers async communication."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Tom Liu",
+      "role": "Tech Lead",
+      "influence_level": 7,
+      "notes": "Tenure: 2 years. Business-focused MBA, prioritizes metrics and ROI over technology. Trusts team recommendations, delegates technical decisions."
+    }
+  ],
+  "blockers": [
+    {
+      "name": "Tom Kim",
+      "role": "Head of DevOps",
+      "influence_level": 8,
+      "notes": "Tenure: 7 years. Business-focused MBA, prioritizes metrics and ROI over technology. Data-driven, requires extensive proof and case studies."
+    }
+  ],
+  "existing_vendor_relationships": [
+    "Microsoft"
+  ],
+  "risks": [
+    "Limited internal technical resources (only 2 DevOps engineers for 50-person team)",
+    "Regulatory changes (GDPR, CCPA) requiring $2M compliance investment",
+    "CFO pushing for 20% cost reduction initiatives across all departments",
+    "Significant technical debt from legacy systems making integration complex and risky",
+    "Recent failed migration project created organizational change fatigue",
+    "Failed previous implementation with competitor product 18 months ago, team skeptical"
+  ],
+  "timeline": "Q2 2026",
+  "resource_needs": [
+    "Training sessions"
+  ],
+  "competitors": [
+    "CircleCI (currently evaluating, 30-day pilot in progress with platform team)",
+    "TeamCity (JetBrains, used by Java teams, 50 build configurations)",
+    "Jenkins (legacy system with 500+ pipelines, looking to replace)"
+  ]
+}

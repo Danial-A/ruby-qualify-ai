@@ -1,0 +1,58 @@
+{
+  "company_name": "InnovativeVentures",
+  "industry": "DevOps",
+  "company_size": 243,
+  "funding_stage": "Series B",
+  "annual_revenue": 17010133,
+  "growth_signals": [
+    "IPO preparation underway, targeting Q4 2026 listing on NASDAQ",
+    "Opened new offices in London, Singapore, Sydney with 200+ employees"
+  ],
+  "budget": 246391,
+  "deal_size_expected": 195900,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "Azure Cloud Services",
+    "AWS (EC2, S3, Lambda, RDS, EKS)",
+    "Kafka"
+  ],
+  "integration_requirements": [],
+  "compliance_requirements": [
+    "PCI-DSS Level 1 (quarterly scans, annual audit)",
+    "ISO 27001:2022 (certified, annual surveillance audit)"
+  ],
+  "primary_contact": "Lauren Miller",
+  "decision_makers": [
+    {
+      "name": "Lauren Miller",
+      "role": "Senior Engineer",
+      "influence_level": 8,
+      "notes": "Tenure: 8 years. External hire 6 months ago, bringing fresh perspective. Prefers in-person meetings, relationship-driven decision maker."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Lisa Patel",
+      "role": "Tech Lead",
+      "influence_level": 8,
+      "notes": "Tenure: 4 years. Business-focused MBA, prioritizes metrics and ROI over technology. Trusts team recommendations, delegates technical decisions."
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "GitHub",
+    "AWS",
+    "Google"
+  ],
+  "risks": [
+    "Budget freeze announced for Q4 2026 pending board review of all capital expenditures",
+    "Board of directors skeptical of new technology investments after failed projects"
+  ],
+  "timeline": "Q3 2026",
+  "resource_needs": [
+    "Standard implementation",
+    "Solutions Engineer for POC",
+    "Training sessions"
+  ],
+  "competitors": []
+}

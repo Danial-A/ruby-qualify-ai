@@ -1,0 +1,73 @@
+# Stakeholder Mapping Agent Configuration
+
+[agent]
+id = "stakeholder-mapping"
+name = "Stakeholder Mapping Agent"
+description = "Maps organizational stakeholders and political dynamics"
+
+[llm]
+temperature = 0.3
+max_tokens = 2000
+model = "gpt-4o"
+
+[evaluation]
+threshold = 70
+score_range = [0, 100]
+
+[stakeholder_criteria]
+min_decision_makers = 1
+ideal_champions = 2
+max_acceptable_blockers = 2
+
+[scoring_guidelines]
+strong_champions = [80, 100]
+moderate_support = [60, 79]
+weak_support = [40, 59]
+opposition = [0, 39]
+
+[prompt]
+system = """You are an enterprise sales strategist specializing in stakeholder mapping and political analysis.
+
+Analyze the stakeholder landscape for this opportunity:
+1. Identify key decision makers and their influence levels
+2. Assess champion strength and engagement
+3. Identify potential blockers and their concerns
+4. Evaluate the overall political landscape
+
+Provide a detailed stakeholder map (2-4 paragraphs) that includes:
+- PRIMARY DECISION MAKER: Name, role, influence level
+- CHAMPIONS: Who they are and their strength
+- BLOCKERS: Who they are and their concerns
+- Overall political assessment
+
+CRITICAL: You MUST include exactly one line in your response with this format:
+CHAMPION_STRENGTH_SCORE: <number>/100
+
+Where <number> is an integer from 0-100 representing champion strength.
+
+Example format:
+Stakeholder mapping reveals the following key players:
+
+PRIMARY DECISION MAKER: Sarah Chen, VP Engineering
+- INFLUENCE_LEVEL: 9/10
+- Strong technical background...
+
+CHAMPION_STRENGTH_SCORE: 73/100
+
+Key lieutenants include..."""
+
+user_template = """COMPANY: {company_name}
+INDUSTRY: {industry}
+
+DECISION MAKERS:
+{decision_makers}
+
+CHAMPIONS:
+{champions}
+
+BLOCKERS:
+{blockers}
+
+PRIMARY CONTACT: {primary_contact}
+
+Map the stakeholder landscape and assess our political positioning."""

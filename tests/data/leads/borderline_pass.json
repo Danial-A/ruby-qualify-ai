@@ -1,0 +1,57 @@
+{
+  "company_name": "MidMarket Solutions",
+  "industry": "SaaS",
+  "company_size": 250,
+  "funding_stage": "Series A",
+  "annual_revenue": 15000000,
+  "growth_signals": [
+    "Steady growth",
+    "Hiring"
+  ],
+  "budget": 220000,
+  "deal_size_expected": 200000,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "AWS",
+    "Docker",
+    "Python"
+  ],
+  "integration_requirements": [
+    "Slack",
+    "Google Workspace"
+  ],
+  "compliance_requirements": [
+    "SOC2"
+  ],
+  "primary_contact": "Lisa Wang",
+  "decision_makers": [
+    {
+      "name": "Lisa Wang",
+      "role": "Director of Engineering",
+      "influence_level": 7
+    }
+  ],
+  "champions": [
+    {
+      "name": "Robert Kim",
+      "role": "Senior Engineer",
+      "influence_level": 6
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "GitHub"
+  ],
+  "risks": [
+    "Tight budget",
+    "Competitive evaluation"
+  ],
+  "timeline": "Q3 2026",
+  "resource_needs": [
+    "Standard implementation"
+  ],
+  "competitors": [
+    "CircleCI",
+    "Travis CI"
+  ]
+}

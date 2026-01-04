@@ -1,0 +1,77 @@
+{
+  "company_name": "PrimeInc",
+  "industry": "Enterprise SaaS",
+  "company_size": 7,
+  "funding_stage": "Seed",
+  "annual_revenue": 970766,
+  "growth_signals": [],
+  "budget": 14624,
+  "deal_size_expected": 116992,
+  "pricing_sensitivity": "high",
+  "tech_stack": [
+    "SOAP APIs",
+    "Custom proprietary systems",
+    "Firebase",
+    "Supabase",
+    "Tailwind CSS 3",
+    "On-premise data centers (3 locations)"
+  ],
+  "integration_requirements": [
+    "Jira Software (Premium, 300+ projects)",
+    "Amplitude (Enterprise, 10M+ events/month)",
+    "Office 365 (E5, 2,000+ licenses)",
+    "Intercom (Advanced plan)",
+    "Looker (Enterprise)"
+  ],
+  "compliance_requirements": [
+    "HITRUST CSF (healthcare security framework)",
+    "FINRA (financial services regulations, audit trail requirements)",
+    "HIPAA (BAA required, PHI handling procedures)"
+  ],
+  "primary_contact": "David Garcia",
+  "decision_makers": [
+    {
+      "name": "David Garcia",
+      "role": "Senior Engineer",
+      "influence_level": 9,
+      "notes": "Tenure: 5 years. Strong technical background, still writes code regularly. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "Robert Patel",
+      "role": "VP Operations",
+      "influence_level": 7,
+      "notes": "Tenure: 8 years. Traditional enterprise background, process-oriented, risk-averse. Trusts team recommendations, delegates technical decisions."
+    }
+  ],
+  "champions": [],
+  "blockers": [
+    {
+      "name": "Lauren Taylor",
+      "role": "VP IT",
+      "influence_level": 7,
+      "notes": "Tenure: 3 years. Business-focused MBA, prioritizes metrics and ROI over technology. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Tom Patel",
+      "role": "Security Director",
+      "influence_level": 6,
+      "notes": "Tenure: 3 years. Previously at Google/Amazon/Microsoft for 5 years. Responds quickly to emails, prefers async communication."
+    }
+  ],
+  "existing_vendor_relationships": [
+    "Salesforce"
+  ],
+  "risks": [
+    "Failed previous implementation with competitor product 18 months ago, team skeptical",
+    "Layoffs announced: 200 employees across engineering and sales organizations",
+    "Tight timeline: must go live before fiscal year end (3 months) for budget recognition",
+    "Board of directors skeptical of new technology investments after failed projects"
+  ],
+  "timeline": "6-12 months",
+  "resource_needs": [
+    "Standard implementation"
+  ],
+  "competitors": [
+    "Buildkite (preferred by platform team, hybrid architecture)"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "company_name": "SmallStartup",
+  "industry": "Retail",
+  "company_size": 10,
+  "funding_stage": "Pre-seed",
+  "annual_revenue": 100000,
+  "growth_signals": [],
+  "budget": 5000,
+  "deal_size_expected": 50000,
+  "pricing_sensitivity": "high",
+  "tech_stack": [
+    "WordPress",
+    "PHP"
+  ],
+  "integration_requirements": [],
+  "compliance_requirements": [],
+  "primary_contact": "John Doe",
+  "decision_makers": [
+    {
+      "name": "John Doe",
+      "role": "Founder",
+      "influence_level": 10
+    }
+  ],
+  "champions": [],
+  "blockers": [],
+  "existing_vendor_relationships": [],
+  "risks": [
+    "Cash flow concerns",
+    "No funding secured"
+  ],
+  "timeline": "Immediate",
+  "resource_needs": [
+    "24/7 support",
+    "Custom development"
+  ],
+  "competitors": []
+}

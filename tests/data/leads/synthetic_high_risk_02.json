@@ -1,0 +1,74 @@
+{
+  "company_name": "SmartSystems",
+  "industry": "Retail",
+  "company_size": 370,
+  "funding_stage": "Private Equity",
+  "annual_revenue": 100117226,
+  "growth_signals": [
+    "Building out new data science and ML team (20 PhD-level hires)",
+    "Recent $50M Series B funding round led by top-tier VC"
+  ],
+  "budget": 211766,
+  "deal_size_expected": 156042,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "AWS (EC2, S3, Lambda, RDS, EKS)",
+    "Terraform",
+    "GraphQL",
+    "Python 3.11 (Django, FastAPI)",
+    "Kafka"
+  ],
+  "integration_requirements": [
+    "Marketo Engage (Ultimate package)",
+    "Workday HCM (Enterprise)",
+    "Datadog (Pro plan, 500+ hosts)",
+    "Jira Software (Premium, 300+ projects)",
+    "Salesforce CRM (Enterprise Edition, 500+ users)"
+  ],
+  "compliance_requirements": [
+    "GDPR (EU data residency requirements, DPO appointed)",
+    "HIPAA (BAA required, PHI handling procedures)"
+  ],
+  "primary_contact": "James Singh",
+  "decision_makers": [
+    {
+      "name": "James Singh",
+      "role": "CFO",
+      "influence_level": 9,
+      "notes": "Tenure: 5 years. Strong technical background, still writes code regularly. Responds quickly to emails, prefers async communication."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Jennifer Davis",
+      "role": "VP Operations",
+      "influence_level": 9,
+      "notes": "Tenure: 5 years. Traditional enterprise background, process-oriented, risk-averse. Hands-on evaluator, wants to test product personally."
+    },
+    {
+      "name": "Alex Park",
+      "role": "VP Operations",
+      "influence_level": 9,
+      "notes": "Tenure: 1 years. Strong technical background, still writes code regularly. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "Atlassian",
+    "GitHub",
+    "Salesforce"
+  ],
+  "risks": [
+    "Layoffs announced: 200 employees across engineering and sales organizations",
+    "Pending merger with competitor expected to close in 6 months, integration uncertainty",
+    "Recent data breach affecting 10,000 customers, regulatory investigation ongoing",
+    "Limited internal technical resources (only 2 DevOps engineers for 50-person team)",
+    "Security audit revealed compliance gaps requiring immediate remediation"
+  ],
+  "timeline": "Immediate",
+  "resource_needs": [
+    "Security review",
+    "24/7 support"
+  ],
+  "competitors": []
+}

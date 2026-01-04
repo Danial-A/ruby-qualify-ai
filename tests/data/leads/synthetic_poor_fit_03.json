@@ -1,0 +1,79 @@
+{
+  "company_name": "PrimeLabs",
+  "industry": "Cybersecurity",
+  "company_size": 18,
+  "funding_stage": "Private Equity",
+  "annual_revenue": 681174,
+  "growth_signals": [
+    "Expanding from SMB to enterprise market segment with dedicated team",
+    "New product line launching Q2 2026 targeting Fortune 500 customers"
+  ],
+  "budget": 4972,
+  "deal_size_expected": 29832,
+  "pricing_sensitivity": "high",
+  "tech_stack": [
+    "Stripe",
+    "Legacy AS/400 systems",
+    "Cloudflare Workers"
+  ],
+  "integration_requirements": [
+    "Segment (Business Tier)",
+    "GitLab Ultimate (self-hosted, 200+ projects)",
+    "Jira Software (Premium, 300+ projects)",
+    "GitHub Enterprise (500+ repos, SAML SSO)"
+  ],
+  "compliance_requirements": [
+    "ISO 27001:2022 (certified, annual surveillance audit)"
+  ],
+  "primary_contact": "Robert Singh",
+  "decision_makers": [
+    {
+      "name": "Robert Singh",
+      "role": "Director of Engineering",
+      "influence_level": 8,
+      "notes": "Tenure: 3 years. Former startup CTO with 2 successful exits, values innovation. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "Kevin Park",
+      "role": "Tech Lead",
+      "influence_level": 7,
+      "notes": "Tenure: 5 years. Traditional enterprise background, process-oriented, risk-averse. Trusts team recommendations, delegates technical decisions."
+    }
+  ],
+  "champions": [],
+  "blockers": [
+    {
+      "name": "John Taylor",
+      "role": "VP Engineering",
+      "influence_level": 6,
+      "notes": "Tenure: 7 years. Previously at Google/Amazon/Microsoft for 10 years. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Michael Wang",
+      "role": "CTO",
+      "influence_level": 6,
+      "notes": "Tenure: 2 years. Strong technical background, still writes code regularly. Prefers in-person meetings, relationship-driven decision maker."
+    }
+  ],
+  "existing_vendor_relationships": [
+    "Salesforce",
+    "Google"
+  ],
+  "risks": [
+    "Existing 3-year contract with incumbent vendor expires in 8 months, renewal under discussion",
+    "Regulatory changes (GDPR, CCPA) requiring $2M compliance investment",
+    "Key champion (VP Engineering) may leave for competitor, succession planning unclear",
+    "Limited internal technical resources (only 2 DevOps engineers for 50-person team)",
+    "Layoffs announced: 200 employees across engineering and sales organizations",
+    "Competitive pressure from well-funded startup with similar solution at lower price"
+  ],
+  "timeline": "Q4 2026",
+  "resource_needs": [
+    "24/7 support",
+    "Standard implementation",
+    "Custom integrations"
+  ],
+  "competitors": [
+    "Jenkins (legacy system with 500+ pipelines, looking to replace)"
+  ]
+}

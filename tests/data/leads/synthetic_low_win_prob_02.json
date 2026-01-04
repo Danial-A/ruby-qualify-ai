@@ -1,0 +1,74 @@
+{
+  "company_name": "GlobalEnterprises",
+  "industry": "Enterprise SaaS",
+  "company_size": 3006,
+  "funding_stage": "Seed",
+  "annual_revenue": 530645791,
+  "growth_signals": [
+    "Won 'Best Enterprise Software' award at major industry conference",
+    "Featured in TechCrunch, Forbes, and WSJ in past quarter"
+  ],
+  "budget": 1299513,
+  "deal_size_expected": 1062388,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "On-premise data centers (3 locations)",
+    "Windows Server 2012 (unsupported)",
+    "Red Hat OpenShift 4.14",
+    "SAP HANA"
+  ],
+  "integration_requirements": [
+    "SAP ERP (S/4HANA)"
+  ],
+  "compliance_requirements": [
+    "ISO 27001:2022 (certified, annual surveillance audit)"
+  ],
+  "primary_contact": "John Rodriguez",
+  "decision_makers": [
+    {
+      "name": "John Rodriguez",
+      "role": "Senior Engineer",
+      "influence_level": 10,
+      "notes": "Tenure: 5 years. External hire 6 months ago, bringing fresh perspective. Trusts team recommendations, delegates technical decisions."
+    }
+  ],
+  "champions": [],
+  "blockers": [
+    {
+      "name": "Jennifer Miller",
+      "role": "VP IT",
+      "influence_level": 6,
+      "notes": "Tenure: 5 years. Business-focused MBA, prioritizes metrics and ROI over technology. Data-driven, requires extensive proof and case studies."
+    },
+    {
+      "name": "Emily Patel",
+      "role": "VP Product",
+      "influence_level": 9,
+      "notes": "Tenure: 2 years. Traditional enterprise background, process-oriented, risk-averse. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Alex Smith",
+      "role": "Senior Engineer",
+      "influence_level": 9,
+      "notes": "Tenure: 1 years. Internal promotion after 1 years, deep company knowledge. Data-driven, requires extensive proof and case studies."
+    }
+  ],
+  "existing_vendor_relationships": [
+    "Google",
+    "GitHub"
+  ],
+  "risks": [
+    "Tight timeline: must go live before fiscal year end (3 months) for budget recognition",
+    "Existing 3-year contract with incumbent vendor expires in 8 months, renewal under discussion",
+    "Failed previous implementation with competitor product 18 months ago, team skeptical"
+  ],
+  "timeline": "Q2 2026",
+  "resource_needs": [
+    "24/7 support",
+    "Solutions Engineer for POC"
+  ],
+  "competitors": [
+    "TeamCity (JetBrains, used by Java teams, 50 build configurations)",
+    "Buildkite (preferred by platform team, hybrid architecture)"
+  ]
+}

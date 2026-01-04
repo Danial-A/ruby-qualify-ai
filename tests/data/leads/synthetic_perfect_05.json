@@ -1,0 +1,109 @@
+{
+  "company_name": "Enterprise Solutions",
+  "industry": "Enterprise SaaS",
+  "company_size": 1002,
+  "funding_stage": "Private Equity",
+  "annual_revenue": 153596050,
+  "growth_signals": [
+    "Revenue growth 150% YoY for past 3 years, on track for $100M ARR",
+    "New product line launching Q2 2026 targeting Fortune 500 customers",
+    "Expanding from SMB to enterprise market segment with dedicated team",
+    "Expanding into 3 new verticals (healthcare, finance, retail) with $50M investment",
+    "Acquired 3 competitors in past 18 months, integrating technology stacks",
+    "Migrating entire infrastructure to cloud (AWS/Azure) - $10M investment",
+    "Recent $50M Series B funding round led by top-tier VC",
+    "Customer base grew from 500 to 5,000 enterprise customers in 12 months"
+  ],
+  "budget": 797170,
+  "deal_size_expected": 436424,
+  "pricing_sensitivity": "low",
+  "tech_stack": [
+    "Datadog",
+    "TypeScript 5.0",
+    "AWS (EC2, S3, Lambda, RDS, EKS)",
+    "Terraform",
+    "Go 1.21",
+    "Kubernetes 1.28",
+    "PostgreSQL 15",
+    "Kafka",
+    "React 18"
+  ],
+  "integration_requirements": [
+    "Workday HCM (Enterprise)",
+    "PagerDuty (Business plan, 50+ users)"
+  ],
+  "compliance_requirements": [
+    "SOX (Sarbanes-Oxley, financial controls)",
+    "FISMA (federal information security requirements)"
+  ],
+  "primary_contact": "Robert Taylor",
+  "decision_makers": [
+    {
+      "name": "Robert Taylor",
+      "role": "Director of Engineering",
+      "influence_level": 8,
+      "notes": "Tenure: 3 years. Former startup CTO with 2 successful exits, values innovation. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "Maria Kim",
+      "role": "Tech Lead",
+      "influence_level": 9,
+      "notes": "Tenure: 4 years. Internal promotion after 4 years, deep company knowledge. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Tom Rodriguez",
+      "role": "Head of DevOps",
+      "influence_level": 7,
+      "notes": "Tenure: 3 years. Former startup CTO with 2 successful exits, values innovation. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Emily Martinez",
+      "role": "VP IT",
+      "influence_level": 8,
+      "notes": "Tenure: 8 years. Previously at Google/Amazon/Microsoft for 4 years. Data-driven, requires extensive proof and case studies."
+    },
+    {
+      "name": "David Wang",
+      "role": "VP Engineering",
+      "influence_level": 7,
+      "notes": "Tenure: 2 years. Internal promotion after 2 years, deep company knowledge. Data-driven, requires extensive proof and case studies."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Maria Smith",
+      "role": "Chief Architect",
+      "influence_level": 7,
+      "notes": "Tenure: 3 years. Internal promotion after 3 years, deep company knowledge. Data-driven, requires extensive proof and case studies."
+    },
+    {
+      "name": "Michelle Taylor",
+      "role": "Security Director",
+      "influence_level": 6,
+      "notes": "Tenure: 6 years. Internal promotion after 6 years, deep company knowledge. Data-driven, requires extensive proof and case studies."
+    }
+  ],
+  "blockers": [],
+  "existing_vendor_relationships": [
+    "GitLab",
+    "Google",
+    "GitHub"
+  ],
+  "risks": [
+    "Existing 3-year contract with incumbent vendor expires in 8 months, renewal under discussion",
+    "Previous vendor relationship ended poorly with litigation, creating trust issues",
+    "Failed previous implementation with competitor product 18 months ago, team skeptical",
+    "CEO announced departure effective Q2, replacement search underway with board"
+  ],
+  "timeline": "Q1 2026",
+  "resource_needs": [
+    "Custom integrations",
+    "Security review",
+    "24/7 support"
+  ],
+  "competitors": [
+    "TeamCity (JetBrains, used by Java teams, 50 build configurations)",
+    "Travis CI (existing contract expires Q3 2026, up for renewal)",
+    "Buildkite (preferred by platform team, hybrid architecture)"
+  ]
+}

@@ -1,0 +1,67 @@
+# Ideal Customer Profile Agent Configuration
+
+[agent]
+id = "ideal-customer-profile"
+name = "ICP Agent"
+description = "Evaluates whether a lead matches the Ideal Customer Profile"
+
+[llm]
+temperature = 0.1
+max_tokens = 1000
+model = "gpt-4o"  # Can be overridden by environment
+# response_format = "ScoringAgentOutput"  # Disabled: Azure OpenAI doesn't support structured outputs yet
+
+[evaluation]
+threshold = 70
+score_range = [0, 100]
+
+[icp_criteria]
+company_size_min = 100
+company_size_max = 5000
+target_industries = ["SaaS", "Technology", "Financial Services", "Healthcare"]
+min_funding_stage = "Series A"
+required_growth_signals = 1
+
+[scoring_guidelines]
+perfect_match = [90, 100]  # Perfect ICP match
+good_fit = [70, 89]        # Good fit with minor gaps
+moderate_fit = [50, 69]    # Moderate fit with concerns
+poor_fit = [0, 49]         # Poor fit
+
+[prompt]
+system = """You are an expert at evaluating whether companies match an Ideal Customer Profile (ICP).
+
+Our ICP:
+- Company size: 100-5000 employees
+- Industries: SaaS, Technology, Financial Services, Healthcare
+- Funding stage: Series A or later
+- Growth indicators: Expanding teams, new funding, market expansion
+
+Evaluate the lead based on:
+1. Company size fit
+2. Industry alignment
+3. Funding stage maturity
+4. Growth signals
+
+Provide a score from 0-100 where:
+- 90-100: Perfect ICP match
+- 70-89: Good fit with minor gaps
+- 50-69: Moderate fit with concerns
+- Below 50: Poor fit
+
+Return ONLY valid JSON in this exact format:
+{
+  "score": <number 0-100>,
+  "reasoning": "<explanation of score>",
+  "recommendation": "<PROCEED or REJECT>"
+}"""
+
+user_template = """Company Profile:
+- Name: {company_name}
+- Industry: {industry}
+- Size: {company_size} employees
+- Funding Stage: {funding_stage}
+- Annual Revenue: {annual_revenue}
+- Growth Signals: {growth_signals}
+
+Evaluate this company's fit against our Ideal Customer Profile."""

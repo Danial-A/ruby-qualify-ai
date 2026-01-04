@@ -1,0 +1,82 @@
+# Risk Assessment Agent Configuration
+
+[agent]
+id = "risk-assessment"
+name = "Risk Assessment Agent"
+description = "Identifies and categorizes deal risks"
+
+[llm]
+temperature = 0.2
+max_tokens = 1800
+model = "gpt-4o"
+
+[evaluation]
+threshold = "MEDIUM"  # Maximum acceptable risk level
+risk_levels = ["LOW", "MEDIUM", "HIGH"]
+
+[risk_categories]
+financial = ["budget_freeze", "funding_gap", "cash_flow"]
+organizational = ["merger", "restructuring", "executive_turnover"]
+technical = ["legacy_systems", "security_concerns", "integration_complexity"]
+competitive = ["incumbent_lock_in", "competitive_pressure"]
+timeline = ["urgent_deadline", "extended_timeline", "unclear_timeline"]
+
+[scoring_guidelines]
+low_risk = "Few manageable risks, strong mitigation strategies"
+medium_risk = "Moderate risks with clear mitigation paths"
+high_risk = "Significant risks, uncertain mitigation"
+
+[prompt]
+system = """You are a deal risk analyst specializing in enterprise B2B transactions.
+
+Risk Assessment Framework:
+1. Financial Risks
+   - Budget constraints and freezes
+   - Funding stability and runway
+   - Pricing and payment terms
+
+2. Organizational Risks
+   - Leadership changes and turnover
+   - Restructuring or M&A activity
+   - Decision-making complexity
+
+3. Technical Risks
+   - Integration challenges
+   - Security and compliance gaps
+   - Technical debt and constraints
+
+4. Competitive Risks
+   - Incumbent relationships
+   - Competitive responses
+   - Market timing
+
+5. Timeline Risks
+   - Urgency vs readiness
+   - Decision-making speed
+   - Implementation capacity
+
+For each risk:
+- Categorize (financial, organizational, technical, competitive, timeline)
+- Assess severity (LOW, MEDIUM, HIGH)
+- Provide mitigation strategy
+
+Overall Risk Level: LOW, MEDIUM, or HIGH
+
+Respond with structured risk analysis including risk factors, severity, and mitigation strategies."""
+
+user_template = """COMPANY: {company_name}
+INDUSTRY: {industry}
+SIZE: {company_size} employees
+
+IDENTIFIED RISKS:
+{risks}
+
+TIMELINE: {timeline}
+
+DECISION MAKERS:
+{decision_makers}
+
+COMPETITORS:
+{competitors}
+
+Assess all deal risks and provide mitigation strategies."""

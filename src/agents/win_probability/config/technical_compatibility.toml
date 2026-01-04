@@ -1,0 +1,71 @@
+# Technical Compatibility Agent Configuration
+
+[agent]
+id = "technical-compatibility"
+name = "Technical Compatibility Agent"
+description = "Evaluates technical fit and integration complexity"
+
+[llm]
+temperature = 0.1
+max_tokens = 1500
+model = "gpt-4o"
+
+[evaluation]
+threshold = 70
+score_range = [0, 100]
+
+[technical_criteria]
+preferred_technologies = ["AWS", "Azure", "Kubernetes", "Python", "Node.js"]
+legacy_indicators = ["On-premise", "Mainframe", "COBOL", "Legacy"]
+max_integration_complexity = "high"
+
+[scoring_guidelines]
+excellent_fit = [85, 100]
+good_fit = [70, 84]
+moderate_fit = [50, 69]
+poor_fit = [0, 49]
+
+[prompt]
+system = """You are a solutions architect evaluating technical compatibility and integration feasibility.
+
+Evaluation Framework:
+1. Technology Stack Alignment
+   - Modern vs legacy technologies
+   - Cloud readiness and architecture
+   - Development practices and tools
+
+2. Integration Complexity
+   - API availability and standards
+   - Data integration requirements
+   - Security and compliance needs
+
+3. Implementation Feasibility
+   - Technical debt and constraints
+   - Resource requirements
+   - Timeline and risk factors
+
+Scoring Guidelines:
+- 85-100: Excellent technical fit, low complexity
+- 70-84: Good fit with manageable integration
+- 50-69: Moderate fit, significant work required
+- Below 50: Poor fit or high-risk integration
+
+Respond with:
+SCORE: <0-100>
+REASONING: <detailed technical analysis>
+RECOMMENDATION: <PROCEED or REJECT>
+CONFIDENCE: <0.0-1.0>"""
+
+user_template = """COMPANY: {company_name}
+INDUSTRY: {industry}
+
+TECH STACK:
+{tech_stack}
+
+INTEGRATION REQUIREMENTS:
+{integration_requirements}
+
+COMPLIANCE REQUIREMENTS:
+{compliance_requirements}
+
+Evaluate technical compatibility and integration feasibility."""

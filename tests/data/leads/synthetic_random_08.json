@@ -1,0 +1,93 @@
+{
+  "company_name": "QuantumCorp",
+  "industry": "Technology",
+  "company_size": 3772,
+  "funding_stage": "Public",
+  "annual_revenue": 330474308,
+  "growth_signals": [
+    "Migrating entire infrastructure to cloud (AWS/Azure) - $10M investment"
+  ],
+  "budget": 1092407,
+  "deal_size_expected": 954821,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "Supabase",
+    "ServiceNow",
+    "SAP HANA",
+    "C#",
+    "GitHub Actions"
+  ],
+  "integration_requirements": [
+    "New Relic (Enterprise, full stack)",
+    "Marketo Engage (Ultimate package)",
+    "Zendesk Support (Enterprise, 50 agents)",
+    "Intercom (Advanced plan)",
+    "Oracle EBS (12.2)"
+  ],
+  "compliance_requirements": [],
+  "primary_contact": "Maria Liu",
+  "decision_makers": [
+    {
+      "name": "Maria Liu",
+      "role": "VP IT",
+      "influence_level": 8,
+      "notes": "Tenure: 6 years. Traditional enterprise background, process-oriented, risk-averse. Prefers in-person meetings, relationship-driven decision maker."
+    },
+    {
+      "name": "James Moore",
+      "role": "Head of DevOps",
+      "influence_level": 7,
+      "notes": "Tenure: 3 years. Previously at Google/Amazon/Microsoft for 3 years. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Jennifer Smith",
+      "role": "CTO",
+      "influence_level": 7,
+      "notes": "Tenure: 6 years. Traditional enterprise background, process-oriented, risk-averse. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Brian Chen",
+      "role": "Director of Engineering",
+      "influence_level": 6,
+      "notes": "Tenure: 6 years. Internal promotion after 6 years, deep company knowledge. Responds quickly to emails, prefers async communication."
+    }
+  ],
+  "blockers": [
+    {
+      "name": "David Singh",
+      "role": "CEO",
+      "influence_level": 6,
+      "notes": "Tenure: 5 years. Business-focused MBA, prioritizes metrics and ROI over technology. Prefers in-person meetings, relationship-driven decision maker."
+    },
+    {
+      "name": "Jennifer Smith",
+      "role": "Chief Architect",
+      "influence_level": 7,
+      "notes": "Tenure: 7 years. Previously at Google/Amazon/Microsoft for 3 years. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "existing_vendor_relationships": [
+    "GitHub",
+    "Google",
+    "Salesforce"
+  ],
+  "risks": [
+    "Budget freeze announced for Q4 2026 pending board review of all capital expenditures",
+    "Regulatory changes (GDPR, CCPA) requiring $2M compliance investment",
+    "Competitive pressure from well-funded startup with similar solution at lower price"
+  ],
+  "timeline": "Q4 2026",
+  "resource_needs": [
+    "Migration support",
+    "Solutions Engineer for POC",
+    "Dedicated account team"
+  ],
+  "competitors": [
+    "Jenkins (legacy system with 500+ pipelines, looking to replace)",
+    "TeamCity (JetBrains, used by Java teams, 50 build configurations)",
+    "Azure DevOps (preferred by IT due to Microsoft partnership, EA discount)",
+    "Travis CI (existing contract expires Q3 2026, up for renewal)"
+  ]
+}

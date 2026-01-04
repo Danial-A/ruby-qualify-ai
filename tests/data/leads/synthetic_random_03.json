@@ -1,0 +1,87 @@
+{
+  "company_name": "GlobalInc",
+  "industry": "Financial Services",
+  "company_size": 4580,
+  "funding_stage": "Series A",
+  "annual_revenue": 396821334,
+  "growth_signals": [],
+  "budget": 1522512,
+  "deal_size_expected": 1784078,
+  "pricing_sensitivity": "high",
+  "tech_stack": [
+    "C#",
+    "MongoDB Atlas",
+    "Redis 7"
+  ],
+  "integration_requirements": [
+    "Office 365 (E5, 2,000+ licenses)",
+    "Salesforce CRM (Enterprise Edition, 500+ users)",
+    "Confluence (Enterprise, 1,000+ spaces)",
+    "Snowflake (Enterprise, 10TB+ data)"
+  ],
+  "compliance_requirements": [
+    "FedRAMP Moderate (government cloud authorization)",
+    "PCI-DSS Level 1 (quarterly scans, annual audit)"
+  ],
+  "primary_contact": "Lisa Wang",
+  "decision_makers": [
+    {
+      "name": "Lisa Wang",
+      "role": "VP Operations",
+      "influence_level": 10,
+      "notes": "Tenure: 8 years. External hire 6 months ago, bringing fresh perspective. Hands-on evaluator, wants to test product personally."
+    },
+    {
+      "name": "Lauren Singh",
+      "role": "Senior Engineer",
+      "influence_level": 10,
+      "notes": "Tenure: 1 years. Strong technical background, still writes code regularly. Hands-on evaluator, wants to test product personally."
+    },
+    {
+      "name": "Tom Wang",
+      "role": "VP IT",
+      "influence_level": 7,
+      "notes": "Tenure: 4 years. Strong technical background, still writes code regularly. Responds quickly to emails, prefers async communication."
+    }
+  ],
+  "champions": [],
+  "blockers": [
+    {
+      "name": "David Williams",
+      "role": "VP IT",
+      "influence_level": 7,
+      "notes": "Tenure: 1 years. Former startup CTO with 2 successful exits, values innovation. Hands-on evaluator, wants to test product personally."
+    },
+    {
+      "name": "Kevin Rodriguez",
+      "role": "Head of DevOps",
+      "influence_level": 7,
+      "notes": "Tenure: 6 years. Traditional enterprise background, process-oriented, risk-averse. Data-driven, requires extensive proof and case studies."
+    },
+    {
+      "name": "William Brown",
+      "role": "Senior Engineer",
+      "influence_level": 6,
+      "notes": "Tenure: 5 years. External hire 6 months ago, bringing fresh perspective. Responds quickly to emails, prefers async communication."
+    }
+  ],
+  "existing_vendor_relationships": [
+    "GitHub",
+    "Microsoft"
+  ],
+  "risks": [
+    "Pending merger with competitor expected to close in 6 months, integration uncertainty",
+    "Failed previous implementation with competitor product 18 months ago, team skeptical",
+    "Board of directors skeptical of new technology investments after failed projects",
+    "Recent failed migration project created organizational change fatigue"
+  ],
+  "timeline": "6-12 months",
+  "resource_needs": [
+    "Solutions Engineer for POC"
+  ],
+  "competitors": [
+    "Drone CI (open source option under consideration, cost-sensitive)",
+    "TeamCity (JetBrains, used by Java teams, 50 build configurations)",
+    "Azure DevOps (preferred by IT due to Microsoft partnership, EA discount)"
+  ]
+}

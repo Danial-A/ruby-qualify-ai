@@ -1,0 +1,76 @@
+{
+  "company_name": "Financial Corp",
+  "industry": "Financial Services",
+  "company_size": 121,
+  "funding_stage": "Growth",
+  "annual_revenue": 188743153,
+  "growth_signals": [],
+  "budget": 658803,
+  "deal_size_expected": 500734,
+  "pricing_sensitivity": "medium",
+  "tech_stack": [
+    "Kafka",
+    "Salesforce Enterprise"
+  ],
+  "integration_requirements": [],
+  "compliance_requirements": [
+    "FedRAMP Moderate (government cloud authorization)",
+    "GDPR (EU data residency requirements, DPO appointed)"
+  ],
+  "primary_contact": "Brian Davis",
+  "decision_makers": [
+    {
+      "name": "Brian Davis",
+      "role": "Engineering Manager",
+      "influence_level": 10,
+      "notes": "Tenure: 4 years. Former startup CTO with 2 successful exits, values innovation. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "James Wang",
+      "role": "VP Operations",
+      "influence_level": 9,
+      "notes": "Tenure: 7 years. Former startup CTO with 2 successful exits, values innovation. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "John Wilson",
+      "role": "CFO",
+      "influence_level": 8,
+      "notes": "Tenure: 7 years. Internal promotion after 7 years, deep company knowledge. Trusts team recommendations, delegates technical decisions."
+    }
+  ],
+  "champions": [
+    {
+      "name": "David Davis",
+      "role": "Security Director",
+      "influence_level": 7,
+      "notes": "Tenure: 4 years. Traditional enterprise background, process-oriented, risk-averse. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Kevin Brown",
+      "role": "VP Engineering",
+      "influence_level": 6,
+      "notes": "Tenure: 1 years. Internal promotion after 1 years, deep company knowledge. Prefers in-person meetings, relationship-driven decision maker."
+    }
+  ],
+  "blockers": [
+    {
+      "name": "Lisa Taylor",
+      "role": "Chief Architect",
+      "influence_level": 9,
+      "notes": "Tenure: 8 years. Strong technical background, still writes code regularly. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "existing_vendor_relationships": [
+    "Salesforce"
+  ],
+  "risks": [
+    "Recent data breach affecting 10,000 customers, regulatory investigation ongoing"
+  ],
+  "timeline": "6-12 months",
+  "resource_needs": [
+    "24/7 support",
+    "Standard implementation",
+    "Solutions Engineer for POC"
+  ],
+  "competitors": []
+}

@@ -1,0 +1,177 @@
+{
+  "synthetic_perfect_01": {
+    "file": "synthetic_perfect_01.json",
+    "scenario": "perfect",
+    "company": "DigitalCorp",
+    "industry": "AI/ML",
+    "expected_outcome": "QUALIFIED"
+  },
+  "synthetic_perfect_02": {
+    "file": "synthetic_perfect_02.json",
+    "scenario": "perfect",
+    "company": "Insurance Systems",
+    "industry": "Insurance",
+    "expected_outcome": "QUALIFIED"
+  },
+  "synthetic_perfect_03": {
+    "file": "synthetic_perfect_03.json",
+    "scenario": "perfect",
+    "company": "E-commerce Technologies",
+    "industry": "E-commerce",
+    "expected_outcome": "QUALIFIED"
+  },
+  "synthetic_perfect_04": {
+    "file": "synthetic_perfect_04.json",
+    "scenario": "perfect",
+    "company": "ApexSystems",
+    "industry": "Media",
+    "expected_outcome": "QUALIFIED"
+  },
+  "synthetic_perfect_05": {
+    "file": "synthetic_perfect_05.json",
+    "scenario": "perfect",
+    "company": "Enterprise Solutions",
+    "industry": "Enterprise SaaS",
+    "expected_outcome": "QUALIFIED"
+  },
+  "synthetic_poor_fit_01": {
+    "file": "synthetic_poor_fit_01.json",
+    "scenario": "poor_fit",
+    "company": "PrimeInc",
+    "industry": "Enterprise SaaS",
+    "expected_outcome": "REJECT (Stage 1)"
+  },
+  "synthetic_poor_fit_02": {
+    "file": "synthetic_poor_fit_02.json",
+    "scenario": "poor_fit",
+    "company": "QuantumSolutions",
+    "industry": "Financial Services",
+    "expected_outcome": "REJECT (Stage 1)"
+  },
+  "synthetic_poor_fit_03": {
+    "file": "synthetic_poor_fit_03.json",
+    "scenario": "poor_fit",
+    "company": "PrimeLabs",
+    "industry": "Cybersecurity",
+    "expected_outcome": "REJECT (Stage 1)"
+  },
+  "synthetic_low_win_prob_01": {
+    "file": "synthetic_low_win_prob_01.json",
+    "scenario": "low_win_prob",
+    "company": "GlobalGroup",
+    "industry": "Healthcare",
+    "expected_outcome": "REJECT (Stage 2)"
+  },
+  "synthetic_low_win_prob_02": {
+    "file": "synthetic_low_win_prob_02.json",
+    "scenario": "low_win_prob",
+    "company": "GlobalEnterprises",
+    "industry": "Enterprise SaaS",
+    "expected_outcome": "REJECT (Stage 2)"
+  },
+  "synthetic_low_win_prob_03": {
+    "file": "synthetic_low_win_prob_03.json",
+    "scenario": "low_win_prob",
+    "company": "TechInc",
+    "industry": "AI/ML",
+    "expected_outcome": "REJECT (Stage 2)"
+  },
+  "synthetic_high_risk_01": {
+    "file": "synthetic_high_risk_01.json",
+    "scenario": "high_risk",
+    "company": "Retail Enterprises",
+    "industry": "Retail",
+    "expected_outcome": "REJECT (Stage 3)"
+  },
+  "synthetic_high_risk_02": {
+    "file": "synthetic_high_risk_02.json",
+    "scenario": "high_risk",
+    "company": "SmartSystems",
+    "industry": "Retail",
+    "expected_outcome": "REJECT (Stage 3)"
+  },
+  "synthetic_high_risk_03": {
+    "file": "synthetic_high_risk_03.json",
+    "scenario": "high_risk",
+    "company": "CloudSolutions",
+    "industry": "Media",
+    "expected_outcome": "REJECT (Stage 3)"
+  },
+  "synthetic_borderline_01": {
+    "file": "synthetic_borderline_01.json",
+    "scenario": "borderline",
+    "company": "ApexLabs",
+    "industry": "Technology",
+    "expected_outcome": "QUALIFIED or REJECT (borderline)"
+  },
+  "synthetic_borderline_02": {
+    "file": "synthetic_borderline_02.json",
+    "scenario": "borderline",
+    "company": "InnovativeEnterprises",
+    "industry": "Manufacturing",
+    "expected_outcome": "QUALIFIED or REJECT (borderline)"
+  },
+  "synthetic_borderline_03": {
+    "file": "synthetic_borderline_03.json",
+    "scenario": "borderline",
+    "company": "InnovativeVentures",
+    "industry": "DevOps",
+    "expected_outcome": "QUALIFIED or REJECT (borderline)"
+  },
+  "synthetic_random_01": {
+    "file": "synthetic_random_01.json",
+    "scenario": "random",
+    "company": "DigitalCorp",
+    "industry": "Telecommunications",
+    "expected_outcome": "VARIES"
+  },
+  "synthetic_random_02": {
+    "file": "synthetic_random_02.json",
+    "scenario": "random",
+    "company": "Financial Corp",
+    "industry": "Financial Services",
+    "expected_outcome": "VARIES"
+  },
+  "synthetic_random_03": {
+    "file": "synthetic_random_03.json",
+    "scenario": "random",
+    "company": "GlobalInc",
+    "industry": "Financial Services",
+    "expected_outcome": "VARIES"
+  },
+  "synthetic_random_04": {
+    "file": "synthetic_random_04.json",
+    "scenario": "random",
+    "company": "SmartLabs",
+    "industry": "Manufacturing",
+    "expected_outcome": "VARIES"
+  },
+  "synthetic_random_05": {
+    "file": "synthetic_random_05.json",
+    "scenario": "random",
+    "company": "SmartEnterprises",
+    "industry": "Enterprise SaaS",
+    "expected_outcome": "VARIES"
+  },
+  "synthetic_random_06": {
+    "file": "synthetic_random_06.json",
+    "scenario": "random",
+    "company": "SmartSystems",
+    "industry": "Financial Services",
+    "expected_outcome": "VARIES"
+  },
+  "synthetic_random_07": {
+    "file": "synthetic_random_07.json",
+    "scenario": "random",
+    "company": "Enterprise Enterprises",
+    "industry": "Enterprise SaaS",
+    "expected_outcome": "VARIES"
+  },
+  "synthetic_random_08": {
+    "file": "synthetic_random_08.json",
+    "scenario": "random",
+    "company": "QuantumCorp",
+    "industry": "Technology",
+    "expected_outcome": "VARIES"
+  }
+}

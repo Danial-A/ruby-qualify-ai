@@ -1,0 +1,90 @@
+{
+  "company_name": "Enterprise Enterprises",
+  "industry": "Enterprise SaaS",
+  "company_size": 4353,
+  "funding_stage": "Public",
+  "annual_revenue": 336112146,
+  "growth_signals": [],
+  "budget": 1920819,
+  "deal_size_expected": 915260,
+  "pricing_sensitivity": "high",
+  "tech_stack": [
+    "Azure Cloud Services",
+    "GraphQL",
+    "Terraform",
+    "Splunk Enterprise",
+    "Go 1.21"
+  ],
+  "integration_requirements": [
+    "Salesforce CRM (Enterprise Edition, 500+ users)",
+    "Microsoft Teams (E5 licenses)",
+    "PagerDuty (Business plan, 50+ users)",
+    "New Relic (Enterprise, full stack)",
+    "Jira Software (Premium, 300+ projects)"
+  ],
+  "compliance_requirements": [],
+  "primary_contact": "Michelle Taylor",
+  "decision_makers": [
+    {
+      "name": "Michelle Taylor",
+      "role": "Engineering Manager",
+      "influence_level": 7,
+      "notes": "Tenure: 8 years. Former startup CTO with 2 successful exits, values innovation. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Jessica Martinez",
+      "role": "Chief Architect",
+      "influence_level": 9,
+      "notes": "Tenure: 5 years. Former startup CTO with 2 successful exits, values innovation. Responds quickly to emails, prefers async communication."
+    },
+    {
+      "name": "James Liu",
+      "role": "Chief Architect",
+      "influence_level": 8,
+      "notes": "Tenure: 1 years. Business-focused MBA, prioritizes metrics and ROI over technology. Responds quickly to emails, prefers async communication."
+    }
+  ],
+  "champions": [
+    {
+      "name": "Maria Wilson",
+      "role": "CTO",
+      "influence_level": 6,
+      "notes": "Tenure: 2 years. Previously at Google/Amazon/Microsoft for 3 years. Prefers in-person meetings, relationship-driven decision maker."
+    }
+  ],
+  "blockers": [
+    {
+      "name": "Brian Taylor",
+      "role": "Security Director",
+      "influence_level": 7,
+      "notes": "Tenure: 8 years. Business-focused MBA, prioritizes metrics and ROI over technology. Trusts team recommendations, delegates technical decisions."
+    },
+    {
+      "name": "Robert Williams",
+      "role": "CTO",
+      "influence_level": 8,
+      "notes": "Tenure: 8 years. Internal promotion after 8 years, deep company knowledge. Data-driven, requires extensive proof and case studies."
+    },
+    {
+      "name": "Michelle Chen",
+      "role": "Security Director",
+      "influence_level": 9,
+      "notes": "Tenure: 4 years. Business-focused MBA, prioritizes metrics and ROI over technology. Hands-on evaluator, wants to test product personally."
+    }
+  ],
+  "existing_vendor_relationships": [
+    "Atlassian"
+  ],
+  "risks": [
+    "CFO pushing for 20% cost reduction initiatives across all departments",
+    "Tight timeline: must go live before fiscal year end (3 months) for budget recognition",
+    "CEO announced departure effective Q2, replacement search underway with board"
+  ],
+  "timeline": "Q1 2026",
+  "resource_needs": [
+    "Compliance audit",
+    "Security review",
+    "Solutions Engineer for POC"
+  ],
+  "competitors": []
+}

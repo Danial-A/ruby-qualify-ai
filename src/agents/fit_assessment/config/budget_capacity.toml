@@ -1,0 +1,79 @@
+# Budget Capacity Agent Configuration
+
+[agent]
+id = "budget-capacity"
+name = "Budget Capacity Agent"
+description = "Evaluates financial capacity and budget alignment"
+
+[llm]
+temperature = 0.1
+max_tokens = 1200
+model = "gpt-4o"
+
+[evaluation]
+threshold = 70
+score_range = [0, 100]
+
+[budget_criteria]
+min_budget_deal_ratio = 0.8  # Budget should be at least 80% of deal size
+ideal_budget_deal_ratio = 1.5  # Ideal is 150% of deal size
+max_deal_revenue_percent = 15  # Deal shouldn't exceed 15% of annual revenue
+
+[scoring_guidelines]
+excellent = [90, 100]  # Budget significantly exceeds deal size
+good = [70, 89]        # Budget adequate with buffer
+moderate = [50, 69]    # Budget tight but feasible
+poor = [0, 49]         # Insufficient budget
+
+[prompt]
+system = """You are a financial analyst evaluating budget capacity for B2B deals.
+
+Evaluation Framework:
+1. Budget vs Deal Size Analysis
+   - Budget/Deal ratio (ideal: 1.2-2.0x)
+   - Buffer for overruns and expansion
+
+2. Financial Health Indicators
+   - Funding stage and runway
+   - Revenue scale vs deal size
+   - Growth trajectory
+
+3. Risk Factors
+   - Budget freeze risks
+   - Pricing sensitivity
+   - Financial constraints
+
+Scoring Guidelines:
+- 90-100: Strong budget, low financial risk
+- 70-89: Adequate budget with minor concerns
+- 50-69: Tight budget, moderate risk
+- Below 50: Insufficient budget or high risk
+
+Respond with:
+SCORE: <0-100>
+REASONING: <detailed analysis>
+RECOMMENDATION: <PROCEED or REJECT>
+CONFIDENCE: <0.0-1.0>"""
+
+user_template = """COMPANY: {company_name}
+INDUSTRY: {industry}
+COMPANY SIZE: {company_size} employees
+
+FINANCIAL INFORMATION:
+- Stated Budget: {budget}
+- Expected Deal Size: {deal_size_expected}
+- Budget/Deal Ratio: {budget_ratio}
+
+FUNDING STAGE: {funding_stage}
+ANNUAL REVENUE: {annual_revenue}
+Deal Size as % of Revenue: {deal_revenue_percent}
+
+PRICING SENSITIVITY: {pricing_sensitivity}
+
+GROWTH SIGNALS:
+{growth_signals}
+
+FINANCIAL RISKS:
+{financial_risks}
+
+Provide your budget capacity assessment following the format specified in the system prompt."""
